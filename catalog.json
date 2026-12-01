@@ -6,14 +6,14 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.5.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.5/Emictory-0.5.5.msi",
-                         "sha256":  "701463080D64D08DDF0F344DE877BA98B7AFBDD7DDB149E517BDF641C68E17AD",
+                         "latestVersion":  "0.5.6.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.6/Emictory-0.5.6.msi",
+                         "sha256":  "823F9ED246F253E1ADA6B786C3D407300EC7D89A6B0F483F94167F8C686BF1A0",
                          "sizeMb":  196.3,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
-                         "releaseNotes":  "Emictory 0.5.5\n\n- PLC: texto estructurado que se ejecuta, LADDER con FC llamadas desde Main y vista en línea dentro de cada FC; el segmento crece con sus bloques; las entradas por conductores llegan a la CPU.\n- Visor: botón «Conectar cables» (anillos en los contactos, clic en uno y en otro) y botón «Mover punta» (arrastrar la punta de un cable a otro contacto).\n- Tableros ordenados: los hilos van por las canaletas, el mazo de la puerta pasa por la bisagra y llega a la canaleta, sin hilos sueltos.\n- Bandejas: aviso cuando un cable cuelga sin bajada y dónde poner una.\n- Cables con calentamiento real: un arranque de motor ya no quema un cable bien dimensionado.\n- Tensión en la carga por el par de contactos (fase–neutro 230 V, fase–fase 400 V).\n- Mandos: la cabecera muestra solo si el equipo funciona.\n- Nuevos: pasamuro, perfiles de PVC, mesa de bandas, estante de 30 cubículos, robot RA-150 con pinza y pedestal, pórtico de llenado con paso de botella.\n- Arreglos: «Alimentado por», puente entre polos, avisos falsos, relé de seguridad, generadores y selectores guardan su estado.",
+                         "releaseNotes":  "Emictory 0.5.6\n\n- Cable quemado: parpadea en rojo cada 2 s con su etiqueta «Cable quemado» y el botón Reparar.\n- Mandos: la pestaña Eventos ya no aparece en barras, repartidores, borneras, protecciones y contactores (salvo un disparo real); los aparatos de paso no anotan «Se detuvo» cuando se corta la energía.\n- Rutas cortas en el título y la barra de estado: una carpeta larga ya no empuja la ventana ni oculta el panel derecho.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
