@@ -6,14 +6,14 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.6.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.6/Emictory-0.5.6.msi",
-                         "sha256":  "823F9ED246F253E1ADA6B786C3D407300EC7D89A6B0F483F94167F8C686BF1A0",
+                         "latestVersion":  "0.5.7.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.7/Emictory-0.5.7.msi",
+                         "sha256":  "3A53C2E3CE5A08AB83E3A42617C4C044B3CEC4D1BE859B61B7C9D528EF5028FB",
                          "sizeMb":  196.3,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
-                         "releaseNotes":  "Emictory 0.5.6\n\n- Cable quemado: parpadea en rojo cada 2 s con su etiqueta «Cable quemado» y el botón Reparar.\n- Mandos: la pestaña Eventos ya no aparece en barras, repartidores, borneras, protecciones y contactores (salvo un disparo real); los aparatos de paso no anotan «Se detuvo» cuando se corta la energía.\n- Rutas cortas en el título y la barra de estado: una carpeta larga ya no empuja la ventana ni oculta el panel derecho.",
+                         "releaseNotes":  "Emictory 0.5.7\n\n- Eventos: los termomagnéticos, diferenciales, guardamotores, contactores y seccionadores muestran siempre su pestaña Eventos (solo se oculta en barras, repartidores, borneras y canalizaciones).\n- Disparos: el peak de corriente que dispara el magnético queda registrado (máximo por intervalo) y el evento muestra su valor, veces In, zona magnética o térmica y tiempo de despeje, con su punto en el gráfico y en la curva I–t.\n- Carga programable: los peaks cortos se aplican siempre y la protección los ve.\n- Cable quemado: la etiqueta queda quieta; solo el cable parpadea en rojo.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
