@@ -6,14 +6,14 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.9.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.9/Emictory-0.5.9.msi",
-                         "sha256":  "4444B68AA0CA43613722D78D8F4E41451A46655440CF4685D9B06079C367ED09",
+                         "latestVersion":  "0.5.10.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.10/Emictory-0.5.10.msi",
+                         "sha256":  "2F4C1C19942F16710453E62CEDC4DCE03A36C6BF12F32C7508704F66F7675C71",
                          "sizeMb":  210.2,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
-                         "releaseNotes":  "Borneras: una boca con una conexión vieja que ya no existe ya no queda «ocupada» y se puede cablear (por ejemplo del PLC a los bornes REM+); Supr borra el cable que llega a una bornera soltando sus bocas.",
+                         "releaseNotes":  "Laboratorio de electricidad del curso: portalámpara E27 de sobreponer, clema de conexión de 2 a 4 polos e interruptor 9/12 con la placa quitable para cablear sus bornes. El peine entre termomagnéticos ahora lleva la tensión con cables reales. Superficies de riel DIN y pisos de apoyo en las estructuras de los cursos.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
