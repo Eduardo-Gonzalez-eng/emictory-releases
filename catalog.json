@@ -18,7 +18,20 @@
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
                                         ],
-                         "requiresWebView2":  true
+                         "requiresWebView2":  true,
+                         "packages":  [
+                                          {
+                                              "id":  "acorehmi",
+                                              "name":  "AcoreHMI",
+                                              "version":  "1.0.59",
+                                              "contract":  1,
+                                              "minProductVersion":  "0.5.12",
+                                              "url":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/acorehmi-v1.0.59/acorehmi-1.0.59.zip",
+                                              "sha256":  "7bbe821ebfecfa6af96e11e5d4d4f59c75fb92d3930220d2b5733d3666d393f7",
+                                              "sizeMb":  2.1,
+                                              "manifest":  "acorehmi.paquete.json"
+                                          }
+                                      ]
                      }
                  ]
 }
