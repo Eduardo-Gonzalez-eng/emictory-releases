@@ -6,19 +6,13 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.12.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.12/Emictory-0.5.12.msi",
-                         "sha256":  "8A7DCFB599C762C182201F01EE98BBF0392C3F6A0162F53C7514AFD407E610E9",
-                         "sizeMb":  299.4,
+                         "latestVersion":  "0.5.13.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.13/Emictory-0.5.13.msi",
+                         "sha256":  "87EC446F84F3701E0296A84459605672ED50EBD6D26DC926D67145E3F26A6854",
+                         "sizeMb":  299.3,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
-                         "releaseNotes":  "Simulador de servidor Modbus TCP (MB-SIM) para riel DIN: su tabla de registros la arma el usuario en la vista de red (bobinas, entradas, registros de entrada y holding, con nombre, valor inicial y variación sola: onda, rampa, aleatorio o seguir a otro registro). Sin alimentación ya no contesta: el PLC y el panel ven la falla de comunicación. Arreglos: instalar programas en un PC o descargar a un panel ya no hace que la planta se recargue y pierda lo no guardado; un bit que sigue a otro registro cambia a la mitad del camino.",
-                         "components":  [
-                                            "Microsoft .NET 10",
-                                            "Microsoft Visual C++"
-                                        ],
-                         "requiresWebView2":  true,
                          "packages":  [
                                           {
                                               "id":  "acorehmi",
@@ -31,7 +25,13 @@
                                               "sizeMb":  2.1,
                                               "manifest":  "acorehmi.paquete.json"
                                           }
-                                      ]
+                                      ],
+                         "releaseNotes":  "El simulador de servidor Modbus TCP (MB-SIM) y el Notebook ya aparecen en el catálogo. Ingeniería de PLC en el PC: los bloques se pueden arrastrar a una línea del LADDER, y al abrir un proyecto con cambios sin guardar se ofrece conservarlos. En la tabla de registros del simulador, las listas desplegables ya no se cierran con la simulación andando. El aviso «MCP trabajando» ya no bloquea la app cuando el asistente solo consulta. Incluye AcoreHMI 1.0.59: no deja descargar si la revisión de la red tiene errores.",
+                         "components":  [
+                                            "Microsoft .NET 10",
+                                            "Microsoft Visual C++"
+                                        ],
+                         "requiresWebView2":  true
                      }
                  ]
 }
