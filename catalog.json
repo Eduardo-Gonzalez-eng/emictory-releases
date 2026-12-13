@@ -6,10 +6,10 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.14.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.14/Emictory-0.5.14.msi",
-                         "sha256":  "1871959806570BEC3DEBA6450270D6DC169652C52D714FAA211E090231279B4E",
-                         "sizeMb":  294.7,
+                         "latestVersion":  "0.5.15.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.15/Emictory-0.5.15.msi",
+                         "sha256":  "92C128D719B95ED4DB5BCB0448C1BCDF886E159AA01F50327A3F19B128AD29E6",
+                         "sizeMb":  295.1,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
@@ -26,7 +26,7 @@
                                               "manifest":  "acorehmi.paquete.json"
                                           }
                                       ],
-                         "releaseNotes":  "Modbus como en TIA Portal: MB_HOLD_REG acepta un área con largo (P#M100.0 WORD 60) o un bloque de datos, y el servidor del PLC responde con la excepción 02 cuando le piden un registro fuera de esa área. Los bloques de comunicación se pueden llamar desde ST, el pin EXCEPCION entrega el código del error y el cliente usa el Unit ID de su conexión (avisa al descargar si no coincide). Cables: cambiar el tipo de un cable ya no cambia el del otro que va entre los mismos dos equipos (por ejemplo, la fase y el neutro de un enchufe). Cursos: el multímetro marca lo que hay de verdad entre sus puntas y la tarjeta del asistente ya no tapa el panel derecho; una tarea puede pedir hacer clic en un cable y se cumple al elegirlo.",
+                         "releaseNotes":  "Modbus: cambiar una fila del simulador Modbus (de fijo a aleatorio, su valor inicial, mÃ­nimo o mÃ¡ximo) ya no corta la lectura del PLC; el simulador cambia en caliente y, si un equipo cambia de puerto, el cliente Modbus del PLC se vuelve a conectar solo, sin recargar. Nueva pestaÃ±a Â«ScriptsÂ» en el entorno 3D: programas en C# con cada equipo por su nombre (M1.Corriente, Q1.Disparado, GEN.Pulsar(\"Tirar\")), con esperas y secuencias.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
