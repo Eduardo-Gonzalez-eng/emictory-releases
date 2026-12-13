@@ -6,10 +6,10 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.13.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.13/Emictory-0.5.13.msi",
-                         "sha256":  "87EC446F84F3701E0296A84459605672ED50EBD6D26DC926D67145E3F26A6854",
-                         "sizeMb":  299.3,
+                         "latestVersion":  "0.5.14.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.14/Emictory-0.5.14.msi",
+                         "sha256":  "1871959806570BEC3DEBA6450270D6DC169652C52D714FAA211E090231279B4E",
+                         "sizeMb":  294.7,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
@@ -26,7 +26,7 @@
                                               "manifest":  "acorehmi.paquete.json"
                                           }
                                       ],
-                         "releaseNotes":  "El simulador de servidor Modbus TCP (MB-SIM) y el Notebook ya aparecen en el catálogo. Ingeniería de PLC en el PC: los bloques se pueden arrastrar a una línea del LADDER, y al abrir un proyecto con cambios sin guardar se ofrece conservarlos. En la tabla de registros del simulador, las listas desplegables ya no se cierran con la simulación andando. El aviso «MCP trabajando» ya no bloquea la app cuando el asistente solo consulta. Incluye AcoreHMI 1.0.59: no deja descargar si la revisión de la red tiene errores.",
+                         "releaseNotes":  "Modbus como en TIA Portal: MB_HOLD_REG acepta un área con largo (P#M100.0 WORD 60) o un bloque de datos, y el servidor del PLC responde con la excepción 02 cuando le piden un registro fuera de esa área. Los bloques de comunicación se pueden llamar desde ST, el pin EXCEPCION entrega el código del error y el cliente usa el Unit ID de su conexión (avisa al descargar si no coincide). Cables: cambiar el tipo de un cable ya no cambia el del otro que va entre los mismos dos equipos (por ejemplo, la fase y el neutro de un enchufe). Cursos: el multímetro marca lo que hay de verdad entre sus puntas y la tarjeta del asistente ya no tapa el panel derecho; una tarea puede pedir hacer clic en un cable y se cumple al elegirlo.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
