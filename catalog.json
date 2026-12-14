@@ -6,10 +6,10 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.15.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.15/Emictory-0.5.15.msi",
-                         "sha256":  "92C128D719B95ED4DB5BCB0448C1BCDF886E159AA01F50327A3F19B128AD29E6",
-                         "sizeMb":  295.1,
+                         "latestVersion":  "0.5.16.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.16/Emictory-0.5.16.msi",
+                         "sha256":  "079EB6E467A72361313C0678F164C8F47D54F2F2E08696BE7726C2A24F9B679E",
+                         "sizeMb":  295.9,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
@@ -26,7 +26,7 @@
                                               "manifest":  "acorehmi.paquete.json"
                                           }
                                       ],
-                         "releaseNotes":  "Modbus: cambiar una fila del simulador Modbus (de fijo a aleatorio, su valor inicial, mÃ­nimo o mÃ¡ximo) ya no corta la lectura del PLC; el simulador cambia en caliente y, si un equipo cambia de puerto, el cliente Modbus del PLC se vuelve a conectar solo, sin recargar. Nueva pestaÃ±a Â«ScriptsÂ» en el entorno 3D: programas en C# con cada equipo por su nombre (M1.Corriente, Q1.Disparado, GEN.Pulsar(\"Tirar\")), con esperas y secuencias.",
+                         "releaseNotes":  "Diferencial con su curva de disparo, la fuga en «Gráficos» y el despeje en el evento; la curva del historial sigue a la reproducción.\n«Cerrar (I)» rearma los interruptores de riel. Carga programable con su pico real y que se repite al volver la tensión.\nFalla de aislación real: un tester en la carcasa marca la tensión de la fase si no hay tierra. El PE pasa por dentro del enchufe.\nUnilineal solo con protecciones y circuitos (cada circuito dice cuántas luminarias y enchufes alimenta) y, en los cursos, con un check por tramo cableado.\nLas lecciones pueden resaltar y comprobar las pestañas Eventos, Errores y Avisos de la tarjeta.\nArreglos: error al mover un panel montado en la tapa de un pedestal; planta compartida en sincronía.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
