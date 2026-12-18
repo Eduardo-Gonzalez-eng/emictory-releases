@@ -6,10 +6,10 @@
                          "description":  "Ingeniería y simulación de plantas de automatización.",
                          "publisher":  "LoDanet",
                          "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                         "latestVersion":  "0.5.16.0",
-                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.16/Emictory-0.5.16.msi",
-                         "sha256":  "079EB6E467A72361313C0678F164C8F47D54F2F2E08696BE7726C2A24F9B679E",
-                         "sizeMb":  295.9,
+                         "latestVersion":  "0.5.17.0",
+                         "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.5.17/Emictory-0.5.17.msi",
+                         "sha256":  "4D3F408B6807F3CB0D0BEE58C07164E74459A9C2475AA5B4C56F4D1B39120A99",
+                         "sizeMb":  296.7,
                          "available":  true,
                          "exeName":  "Emictory.exe",
                          "accent":  "#2F7BF6",
@@ -26,7 +26,7 @@
                                               "manifest":  "acorehmi.paquete.json"
                                           }
                                       ],
-                         "releaseNotes":  "Diferencial con su curva de disparo, la fuga en «Gráficos» y el despeje en el evento; la curva del historial sigue a la reproducción.\n«Cerrar (I)» rearma los interruptores de riel. Carga programable con su pico real y que se repite al volver la tensión.\nFalla de aislación real: un tester en la carcasa marca la tensión de la fase si no hay tierra. El PE pasa por dentro del enchufe.\nUnilineal solo con protecciones y circuitos (cada circuito dice cuántas luminarias y enchufes alimenta) y, en los cursos, con un check por tramo cableado.\nLas lecciones pueden resaltar y comprobar las pestañas Eventos, Errores y Avisos de la tarjeta.\nArreglos: error al mover un panel montado en la tapa de un pedestal; planta compartida en sincronía.",
+                         "releaseNotes":  "Instrumentos de prueba nuevos: probador de tensión, megóhmetro (250/500/1000 V) y telurómetro. Multímetro con posición OFF, pinza de continua (A CC) y categoría CAT III; puntas de 1,5 m. Osciloscopio a batería o de mesa (COM a tierra). Diferencial: falla franca por el PE, fuga de alta resistencia y corriente residual calculada por el circuito. Candado y tarjeta en las protecciones. Medidor bidireccional (consumida e inyectada) y acometida desconectable. Fusible ANL de batería, mesa FV con módulos en serie y temperatura, escalera tijera. Inversor con decimales. Las puntas de prueba ya no ocupan bornes ni dan falsos cortos a tierra. El visor 3D ya no queda negro tras un cambio de pantalla.",
                          "components":  [
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
