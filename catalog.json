@@ -31,7 +31,40 @@
                                             "Microsoft .NET 10",
                                             "Microsoft Visual C++"
                                         ],
-                         "requiresWebView2":  true
+                         "requiresWebView2":  true,
+                         "platforms":  {
+                                           "osx-arm64":  {
+                                                             "latestVersion":  "0.6.0.0",
+                                                             "available":  true,
+                                                             "kind":  "app-zip",
+                                                             "exeName":  "EmictoryPortatil",
+                                                             "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
+                                                             "bundleName":  "Emictory.app",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.0/Emictory-0.6.0-macos-arm64.zip",
+                                                             "sha256":  "1AC8AE6E6CD3473643FA49FAB5D939D87AD164B3B2D24E96113BC2348EA41FDE",
+                                                             "sizeMb":  466.6,
+                                                             "components":  [
+
+                                                                            ],
+                                                             "requiresWebView2":  false
+                                                         },
+                                           "linux-x64":  {
+                                                             "latestVersion":  "0.6.0.0",
+                                                             "available":  true,
+                                                             "kind":  "deb",
+                                                             "exeName":  "EmictoryPortatil",
+                                                             "windowExe":  "ventana/electron/emictory-ventana",
+                                                             "packageName":  "emictory",
+                                                             "installDir":  "/opt/LoDanet/Emictory",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.0/emictory_0.6.0_amd64.deb",
+                                                             "sha256":  "597D6F13F4DB313865E3BBA4E23696C57E60B6D6BCEEC58DC09D44084697C8F7",
+                                                             "sizeMb":  466.2,
+                                                             "components":  [
+
+                                                                            ],
+                                                             "requiresWebView2":  false
+                                                         }
+                                       }
                      }
                  ]
 }
