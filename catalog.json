@@ -34,37 +34,56 @@
                          "requiresWebView2":  true,
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.1.0",
+                                                             "latestVersion":  "0.6.2.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.1/Emictory-0.6.1-macos-arm64.zip",
-                                                             "sha256":  "B70DA9F01A5B06815EABCC16D4ECAC2C42E7C5589D54206D31A4CEA0131EBD41",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.2/Emictory-0.6.2-macos-arm64.zip",
+                                                             "sha256":  "461DD9058D0242E692F929CAF1D2E31CB6E2A25FE4FFCD05E50031781D4CC6F6",
                                                              "sizeMb":  466.6,
                                                              "components":  [
 
                                                                             ],
+                                                             "releaseNotes":  "Emictory MP, la nueva versión de Emictory: la misma en Windows, macOS y Linux. Incluye los cursos de Autocélera 2.0.3.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.1.0",
+                                                             "latestVersion":  "0.6.2.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.1/emictory_0.6.1_amd64.deb",
-                                                             "sha256":  "86D8E57217A4CB96915A446E53E2158E292667CF294303CCBD5349207D5E3E1E",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.2/emictory_0.6.2_amd64.deb",
+                                                             "sha256":  "8D5998ACE5D6841BD431B4ECC37EE140EBF92B1AEEEDBA67FA017B79BD1A8E70",
                                                              "sizeMb":  466.2,
                                                              "components":  [
 
                                                                             ],
+                                                             "releaseNotes":  "Emictory MP, la nueva versión de Emictory: la misma en Windows, macOS y Linux. Incluye los cursos de Autocélera 2.0.3.",
                                                              "requiresWebView2":  false
-                                                         }
-                                       }
+                                                         },
+                                           "win-x64":  {
+                                                           "latestVersion":  "0.6.2.0",
+                                                           "available":  true,
+                                                           "kind":  "msi",
+                                                           "exeName":  "EmictoryPortatil.exe",
+                                                           "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
+                                                           "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.2/Emictory-0.6.2.msi",
+                                                           "sha256":  "FBCA729B5E01188728299EB52C869CF1EC9B28213A4022CC86C013DA5E95E16B",
+                                                           "sizeMb":  412.4,
+                                                           "components":  [
+
+                                                                          ],
+                                                           "releaseNotes":  "Emictory MP, la nueva versión de Emictory: la misma en Windows, macOS y Linux. Incluye los cursos de Autocélera 2.0.3.",
+                                                           "requiresWebView2":  false
+                                                       }
+                                       },
+                         "legacyNotice":  "con soporte hasta marzo de 2027"
                      }
                  ]
 }
