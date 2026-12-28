@@ -68,19 +68,19 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
-                                                           "latestVersion":  "0.6.4.0",
+                                                           "latestVersion":  "0.6.5.0",
                                                            "available":  true,
                                                            "kind":  "msi",
                                                            "exeName":  "EmictoryPortatil.exe",
                                                            "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
                                                            "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.4/Emictory-0.6.4.msi",
-                                                           "sha256":  "0CB9CD4DD82F6B1D548CCED03174D10EB289B810347C3C9A25455D4FC936A04D",
-                                                           "sizeMb":  412.5,
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.5/Emictory-0.6.5.msi",
+                                                           "sha256":  "F15F7168D1D34E32A74F878BF8D39ED74D714B6F42673DB5E4086FBA9F5A2BF8",
+                                                           "sizeMb":  413.3,
                                                            "components":  [
 
                                                                           ],
-                                                           "releaseNotes":  "Emictory MP 0.6.4: pantalla de proyectos al abrir, para crear, abrir y volver a tus plantas en un solo lugar (guardar proyectos en la nube llega pronto). Servidor de control web: maneja las consolas de los equipos desde el teléfono con un QR y un PIN (planes Basic, Pro y Colaborativo). Visor 3D más rápido, vista en vivo del PLC en escalera con colores y cursos de Autocélera 2.1.0.",
+                                                           "releaseNotes":  "Emictory versión MP 0.6.5: el PLC parte con lo que tenía cargado al abrir la planta y trae la ventana «Establecer conexión online». Cables más nítidos y parejos de lejos; «Mover punta» lleva el cordón entero. Mangueras con puntos de paso y manijas. El grupo electrógeno ya no se hunde al arrancar motores. Avisos de bombas en paralelo y en serie. Planos: la rueda desplaza y el zoom va con las lupas. Proyectos ordenados por fecha, Ctrl+Z después de «Quitar todo» y más correcciones.",
                                                            "requiresWebView2":  false
                                                        }
                                        }
