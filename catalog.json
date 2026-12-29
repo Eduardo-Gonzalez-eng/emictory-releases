@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.7.0",
+                                                             "latestVersion":  "0.6.8.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.7/Emictory-0.6.7-macos-arm64.zip",
-                                                             "sha256":  "579D871D9A37B7D62D2B30A6A1834805298AB1C60D6E6F0A8850C29B526AE9DE",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.8/Emictory-0.6.8-macos-arm64.zip",
+                                                             "sha256":  "E40D89B6AA1828177629CB7F9403FFB2CAFC9905D638EC479786199BDBF5BF0E",
                                                              "sizeMb":  467.6,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.7: trae el complemento Cursos de Autocélera 2.4.0. El avance de los cursos se guarda en la cuenta de Autocélera; sin internet queda en el computador y se sube al volver la conexión. Los cursos instalados que ya no están en el catálogo no aparecen repetidos. El asistente de la lección se puede abrir en el teléfono con un código QR, en la misma red.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.8: los complementos se actualizan solos. Al abrir, Emictory revisa si hay una versión nueva de cada complemento, la baja, la comprueba y la usa al reiniciar; sin internet sigue con la que tiene. La barra de arriba suma el botón Scripts, que abre la pestaña de scripts del entorno 3D.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
