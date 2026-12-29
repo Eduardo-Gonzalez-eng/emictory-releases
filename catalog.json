@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.10.0",
+                                                             "latestVersion":  "0.6.11.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.10/emictory_0.6.10_amd64.deb",
-                                                             "sha256":  "53C6C84CB9A33D8AA8FC885BBACD97E495EEB1DBAEBF945CE629637D8287368C",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.11/emictory_0.6.11_amd64.deb",
+                                                             "sha256":  "58B55AF30EF2E0ED2DA8EC230F6565F9FEACB004A1480C9A2F098C4040B36024",
                                                              "sizeMb":  467.3,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.10: el visor 3D ya no queda en blanco al desconectar y volver a conectar Escritorio remoto, al cambiar de pantalla o al volver de suspender. Se recupera solo, con la planta, la simulación y la lección tal como estaban.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.11: en las lecciones la cámara encuadra igual con los paneles abiertos o cerrados. La pizarra se ve entera y legible aunque el panel «Mandos» esté cerrado y el asistente vaya en su ventana o en el teléfono.",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
