@@ -68,19 +68,19 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
-                                                           "latestVersion":  "0.6.9.0",
+                                                           "latestVersion":  "0.6.10.0",
                                                            "available":  true,
                                                            "kind":  "msi",
                                                            "exeName":  "EmictoryPortatil.exe",
                                                            "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
                                                            "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.9/Emictory-0.6.9.msi",
-                                                           "sha256":  "B822440BBBA6F740BDD4C2E402E37131AFCB4082880A471BA684C056882F49C6",
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.10/Emictory-0.6.10.msi",
+                                                           "sha256":  "405C2E6763FD8519F9A05179A929BAEEFD0A45591F5F54D75556904EE7C0A0B2",
                                                            "sizeMb":  413.4,
                                                            "components":  [
 
                                                                           ],
-                                                           "releaseNotes":  "Emictory versión MP 0.6.9: en Complementos, la tarjeta de cada complemento muestra cuando se está actualizando, con el avance de la bajada, y avisa cuando la versión nueva queda lista. Un botón reinicia Emictory para empezar a usarla.",
+                                                           "releaseNotes":  "Emictory versión MP 0.6.10: el visor 3D ya no queda en blanco al desconectar y volver a conectar Escritorio remoto, al cambiar de pantalla o al volver de suspender. Se recupera solo, con la planta, la simulación y la lección tal como estaban.",
                                                            "requiresWebView2":  false
                                                        }
                                        }
