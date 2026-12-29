@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.5.0",
+                                                             "latestVersion":  "0.6.6.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.5/emictory_0.6.5_amd64.deb",
-                                                             "sha256":  "4A71BB7B8D778DDB4AF7CB1DF39AEFAE4F5B636942715E523621D0304EF30F80",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.6/emictory_0.6.6_amd64.deb",
+                                                             "sha256":  "74EF4D17AB76F85C56F11AB9304067C5662739E549DC4353487CEF5BDE4237FB",
                                                              "sizeMb":  467.2,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.5: el PLC parte con lo que tenía cargado al abrir la planta y trae la ventana «Establecer conexión online». Cables más nítidos y parejos de lejos; «Mover punta» lleva el cordón entero. Mangueras con puntos de paso y manijas. El grupo electrógeno ya no se hunde al arrancar motores. Avisos de bombas en paralelo y en serie. Planos: la rueda desplaza y el zoom va con las lupas. Proyectos ordenados por fecha, Ctrl+Z después de «Quitar todo» y más correcciones.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.6: actualiza el complemento Cursos de Autocélera a la versión 2.2.0. Incluye lo de la 0.6.6: el PLC parte con lo que tenía cargado al abrir la planta, cables más nítidos y parejos de lejos, mangueras con puntos de paso y manijas, avisos de bombas en paralelo y en serie y más correcciones.",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
