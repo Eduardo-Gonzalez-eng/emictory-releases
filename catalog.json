@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.6.0",
+                                                             "latestVersion":  "0.6.7.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.6/Emictory-0.6.6-macos-arm64.zip",
-                                                             "sha256":  "DAF255986AEC0AC21A57FD37B3E70D235D3467E1A435A03DBBB3C3E0229E0E8C",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.7/Emictory-0.6.7-macos-arm64.zip",
+                                                             "sha256":  "579D871D9A37B7D62D2B30A6A1834805298AB1C60D6E6F0A8850C29B526AE9DE",
                                                              "sizeMb":  467.6,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.6: actualiza el complemento Cursos de Autocélera a la versión 2.2.0. Incluye lo de la 0.6.6: el PLC parte con lo que tenía cargado al abrir la planta, cables más nítidos y parejos de lejos, mangueras con puntos de paso y manijas, avisos de bombas en paralelo y en serie y más correcciones.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.7: trae el complemento Cursos de Autocélera 2.4.0. El avance de los cursos se guarda en la cuenta de Autocélera; sin internet queda en el computador y se sube al volver la conexión. Los cursos instalados que ya no están en el catálogo no aparecen repetidos. El asistente de la lección se puede abrir en el teléfono con un código QR, en la misma red.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
