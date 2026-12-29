@@ -68,19 +68,19 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
-                                                           "latestVersion":  "0.6.8.0",
+                                                           "latestVersion":  "0.6.9.0",
                                                            "available":  true,
                                                            "kind":  "msi",
                                                            "exeName":  "EmictoryPortatil.exe",
                                                            "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
                                                            "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.8/Emictory-0.6.8.msi",
-                                                           "sha256":  "B0EB15E24772DFB8C0C46678A1AC210AEB1C9579CF99A5AA562C260FEA1D17B5",
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.9/Emictory-0.6.9.msi",
+                                                           "sha256":  "B822440BBBA6F740BDD4C2E402E37131AFCB4082880A471BA684C056882F49C6",
                                                            "sizeMb":  413.4,
                                                            "components":  [
 
                                                                           ],
-                                                           "releaseNotes":  "Emictory versión MP 0.6.8: los complementos se actualizan solos. Al abrir, Emictory revisa si hay una versión nueva de cada complemento, la baja, la comprueba y la usa al reiniciar; sin internet sigue con la que tiene. La barra de arriba suma el botón Scripts, que abre la pestaña de scripts del entorno 3D.",
+                                                           "releaseNotes":  "Emictory versión MP 0.6.9: en Complementos, la tarjeta de cada complemento muestra cuando se está actualizando, con el avance de la bajada, y avisa cuando la versión nueva queda lista. Un botón reinicia Emictory para empezar a usarla.",
                                                            "requiresWebView2":  false
                                                        }
                                        }
