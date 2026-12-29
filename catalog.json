@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.10.0",
+                                                             "latestVersion":  "0.6.11.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.10/Emictory-0.6.10-macos-arm64.zip",
-                                                             "sha256":  "730F7887877D7B226CFDD79DCF5E68E34888606ED5C7B4FE3A8EFE2EB3AA7988",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.11/Emictory-0.6.11-macos-arm64.zip",
+                                                             "sha256":  "C7C648247F1C48F16DAEF033589512143E56AC44895BC44D0A672BCCAE8F2B86",
                                                              "sizeMb":  467.7,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.10: el visor 3D ya no queda en blanco al desconectar y volver a conectar Escritorio remoto, al cambiar de pantalla o al volver de suspender. Se recupera solo, con la planta, la simulación y la lección tal como estaban.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.11: en las lecciones la cámara encuadra igual con los paneles abiertos o cerrados. La pizarra se ve entera y legible aunque el panel «Mandos» esté cerrado y el asistente vaya en su ventana o en el teléfono.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
