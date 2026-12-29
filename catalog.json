@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.9.0",
+                                                             "latestVersion":  "0.6.10.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.9/emictory_0.6.9_amd64.deb",
-                                                             "sha256":  "7E3C7D6A3467DA921A1CD58F113EE5D854F2C02E82F597B9EF2CEABC03B4FAEA",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.10/emictory_0.6.10_amd64.deb",
+                                                             "sha256":  "53C6C84CB9A33D8AA8FC885BBACD97E495EEB1DBAEBF945CE629637D8287368C",
                                                              "sizeMb":  467.3,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.9: en Complementos, la tarjeta de cada complemento muestra cuando se está actualizando, con el avance de la bajada, y avisa cuando la versión nueva queda lista. Un botón reinicia Emictory para empezar a usarla.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.10: el visor 3D ya no queda en blanco al desconectar y volver a conectar Escritorio remoto, al cambiar de pantalla o al volver de suspender. Se recupera solo, con la planta, la simulación y la lección tal como estaban.",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
