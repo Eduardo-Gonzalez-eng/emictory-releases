@@ -68,19 +68,19 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
-                                                           "latestVersion":  "0.6.12.0",
+                                                           "latestVersion":  "0.6.13.0",
                                                            "available":  true,
                                                            "kind":  "msi",
                                                            "exeName":  "EmictoryPortatil.exe",
                                                            "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
                                                            "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.12/Emictory-0.6.12.msi",
-                                                           "sha256":  "A1B121252C6FD43F19E47EDB0461E625E21CF1CAB4F075CA5C24194A912FD14E",
-                                                           "sizeMb":  414.4,
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.13/Emictory-0.6.13.msi",
+                                                           "sha256":  "C77748F98FA992058B7DA39CF2EB4042FADB844411B14B50D4664219E65F8C7E",
+                                                           "sizeMb":  415.2,
                                                            "components":  [
 
                                                                           ],
-                                                           "releaseNotes":  "Emictory versión MP 0.6.12: los scripts tienen ventana propia, con editor de código en colores, autocompletado de los equipos de la planta y sus mandos, errores marcados en su línea, consola y referencia; cada planta guarda sus scripts. El multímetro oculta sus cables de prueba al medir con la pinza y enciende una luz en continuidad. El asistente minimizado queda como un círculo flotante. Los complementos pueden sumar herramientas al menú, abrir su propia ventana y traer modelos a «Librerías».",
+                                                           "releaseNotes":  "Emictory versión MP 0.6.13: instrumentos de medida nuevos en «Instrumentos de prueba»: probador de tensión, megóhmetro, telurómetro con su pica auxiliar, pinza de potencia y armónicos, analizador de red con sonda flexible, termómetro infrarrojo y cámara termográfica. Sus lecturas salen del cálculo de la planta: armónicos y THD de variadores y fuentes conmutadas, potencia y energía, y temperatura de equipos, bornes y cables. Una ventana flotante minimizada queda como su círculo. La escalera de tijera ya no choca con el piso y las piezas chicas se ven con su modelo real de cerca.",
                                                            "requiresWebView2":  false
                                                        }
                                        }
