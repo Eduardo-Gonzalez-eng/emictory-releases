@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.11.0",
+                                                             "latestVersion":  "0.6.12.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.11/emictory_0.6.11_amd64.deb",
-                                                             "sha256":  "58B55AF30EF2E0ED2DA8EC230F6565F9FEACB004A1480C9A2F098C4040B36024",
-                                                             "sizeMb":  467.3,
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.12/emictory_0.6.12_amd64.deb",
+                                                             "sha256":  "BC59AFFCE96BC1802D1B2A9C5EB6C01C76B29958574D28EDB3BA76307716991B",
+                                                             "sizeMb":  468.5,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.11: en las lecciones la cámara encuadra igual con los paneles abiertos o cerrados. La pizarra se ve entera y legible aunque el panel «Mandos» esté cerrado y el asistente vaya en su ventana o en el teléfono.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.12: los scripts tienen ventana propia, con editor de código en colores, autocompletado de los equipos de la planta y sus mandos, errores marcados en su línea, consola y referencia; cada planta guarda sus scripts. El multímetro oculta sus cables de prueba al medir con la pinza y enciende una luz en continuidad. El asistente minimizado queda como un círculo flotante. Los complementos pueden sumar herramientas al menú, abrir su propia ventana y traer modelos a «Librerías».",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
