@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.13.0",
+                                                             "latestVersion":  "0.6.14.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.13/Emictory-0.6.13-macos-arm64.zip",
-                                                             "sha256":  "B8CE8342B0D253EE609A2E32AD0A369322072B03466CEDFD10BA80106579B07A",
-                                                             "sizeMb":  469.9,
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.14/Emictory-0.6.14-macos-arm64.zip",
+                                                             "sha256":  "EEBC012DC54D1DEF6998C867F8B3B69859F1BCB0D90B32C1E9BE6A08AB49BD34",
+                                                             "sizeMb":  471.8,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.13: instrumentos de medida nuevos en «Instrumentos de prueba»: probador de tensión, megóhmetro, telurómetro con su pica auxiliar, pinza de potencia y armónicos, analizador de red con sonda flexible, termómetro infrarrojo y cámara termográfica. Sus lecturas salen del cálculo de la planta: armónicos y THD de variadores y fuentes conmutadas, potencia y energía, y temperatura de equipos, bornes y cables. Una ventana flotante minimizada queda como su círculo. La escalera de tijera ya no choca con el piso y las piezas chicas se ven con su modelo real de cerca.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.14: la pinza amperimétrica mide la suma de lo que pasa por su mordaza y separa el conductor elegido para abrazarlo solo. El medidor de energía trae el botón «Reiniciar», que pregunta antes de poner el contador en 0. Los diálogos de archivos (abrir un proyecto, «Buscar…», guardar, importar y exportar) los abre la propia ventana y ya no quedan escondidos detrás de ella; en la pantalla de proyectos el botón se llama «Abrir proyecto». Personaje de pie al que se le ponen y quitan elementos de protección personal de la librería. Con un medidor contando, Ctrl+Z vuelve a deshacer un arrastre y los cables conservan su ruta. En las lecciones, la pieza soltada fuera de su lugar vuelve sola. Los complementos cargan su versión nueva sin reiniciar Emictory.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
