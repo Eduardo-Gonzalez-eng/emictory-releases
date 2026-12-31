@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.15.0",
+                                                             "latestVersion":  "0.6.16.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.15/Emictory-0.6.15-macos-arm64.zip",
-                                                             "sha256":  "50A78A7C5FE5D6EE6B8CF547257301E3CAEBBB67812E2F89522972596EB6C9F4",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.16/Emictory-0.6.16-macos-arm64.zip",
+                                                             "sha256":  "88081BF2CBDA05188E034BF471D37728397124C6CAC3D48B4311F31A68918689",
                                                              "sizeMb":  474.7,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.15: el personaje se rehízo con medidas reales y queda de pie derecho, con ropa de tela suelta (polera con caída y pliegues, pantalón recto de trabajo) y sin brillo. El puño del overol ya no asoma por los guantes.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.16: los cables traen menos puntos de ajuste, quedan fijos al mover otro objeto, no se atraviesan entre sí y sus puntas sueltas no quedan una sobre otra. El enchufe recibe la llegada también por sus bornes puente, y por el frente solo entra la clavija. En las prácticas con el código chileno de colores, el cordón que llega a bornes sale con neutro blanco, fase azul y tierra verde/amarillo.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
