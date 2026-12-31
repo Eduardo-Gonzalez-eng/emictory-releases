@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.14.0",
+                                                             "latestVersion":  "0.6.15.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.14/emictory_0.6.14_amd64.deb",
-                                                             "sha256":  "FEF0AD3B4BA7C74AD9B6F32B5034BD6558936C35477069312325509FF7AED265",
-                                                             "sizeMb":  471.4,
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.15/emictory_0.6.15_amd64.deb",
+                                                             "sha256":  "2D815EC37CED1A619431C2994F25C1CA94F485DDC10C5611B213E008F7F0A4BE",
+                                                             "sizeMb":  474.3,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.14: la pinza amperimétrica mide la suma de lo que pasa por su mordaza y separa el conductor elegido para abrazarlo solo. El medidor de energía trae el botón «Reiniciar», que pregunta antes de poner el contador en 0. Los diálogos de archivos (abrir un proyecto, «Buscar…», guardar, importar y exportar) los abre la propia ventana y ya no quedan escondidos detrás de ella; en la pantalla de proyectos el botón se llama «Abrir proyecto». Personaje de pie al que se le ponen y quitan elementos de protección personal de la librería. Con un medidor contando, Ctrl+Z vuelve a deshacer un arrastre y los cables conservan su ruta. En las lecciones, la pieza soltada fuera de su lugar vuelve sola. Los complementos cargan su versión nueva sin reiniciar Emictory.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.15: el personaje se rehízo con medidas reales y queda de pie derecho, con ropa de tela suelta (polera con caída y pliegues, pantalón recto de trabajo) y sin brillo. El puño del overol ya no asoma por los guantes.",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
