@@ -68,19 +68,19 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
-                                                           "latestVersion":  "0.6.16.0",
+                                                           "latestVersion":  "0.6.17.0",
                                                            "available":  true,
                                                            "kind":  "msi",
                                                            "exeName":  "EmictoryPortatil.exe",
                                                            "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
                                                            "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.16/Emictory-0.6.16.msi",
-                                                           "sha256":  "4837ECED701FD479AF25F945B2B60C2590992433FDD4396FDCEAFC53BF4BF404",
-                                                           "sizeMb":  419.4,
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.17/Emictory-0.6.17.msi",
+                                                           "sha256":  "24C60C1E3FA4F620DF94D316DE407125D50496AA58E18C657736BF2323F61A50",
+                                                           "sizeMb":  419.5,
                                                            "components":  [
 
                                                                           ],
-                                                           "releaseNotes":  "Emictory versión MP 0.6.16: los cables traen menos puntos de ajuste, quedan fijos al mover otro objeto, no se atraviesan entre sí y sus puntas sueltas no quedan una sobre otra. El enchufe recibe la llegada también por sus bornes puente, y por el frente solo entra la clavija. En las prácticas con el código chileno de colores, el cordón que llega a bornes sale con neutro blanco, fase azul y tierra verde/amarillo.",
+                                                           "releaseNotes":  "Emictory versión MP 0.6.17: los puntos de ajuste y las curvas de un cable se ven siempre al elegirlo, aunque algo los tape. El enchufe alimentado desde abajo recibe el cable por su entrada de abajo, con la vuelta dentro de la caja. En las prácticas, los cables que ya vienen puestos pasan solos por los tubos y canaletas.",
                                                            "requiresWebView2":  false
                                                        }
                                        }
