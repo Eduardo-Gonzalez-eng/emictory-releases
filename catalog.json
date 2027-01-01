@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.16.0",
+                                                             "latestVersion":  "0.6.17.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.16/emictory_0.6.16_amd64.deb",
-                                                             "sha256":  "052B77F8F56F7546F5E4247092DC208B7315EF3F079B7F84D7E26F228819B5B5",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.17/emictory_0.6.17_amd64.deb",
+                                                             "sha256":  "6BA744B21455166F03E5778A0BC0F23BBAB4B55A7DB797A6E75865A622762E27",
                                                              "sizeMb":  474.3,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.16: los cables traen menos puntos de ajuste, quedan fijos al mover otro objeto, no se atraviesan entre sí y sus puntas sueltas no quedan una sobre otra. El enchufe recibe la llegada también por sus bornes puente, y por el frente solo entra la clavija. En las prácticas con el código chileno de colores, el cordón que llega a bornes sale con neutro blanco, fase azul y tierra verde/amarillo.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.17: los puntos de ajuste y las curvas de un cable se ven siempre al elegirlo, aunque algo los tape. El enchufe alimentado desde abajo recibe el cable por su entrada de abajo, con la vuelta dentro de la caja. En las prácticas, los cables que ya vienen puestos pasan solos por los tubos y canaletas.",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
