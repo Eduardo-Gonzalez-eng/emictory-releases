@@ -68,19 +68,19 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
-                                                           "latestVersion":  "0.6.17.0",
+                                                           "latestVersion":  "0.6.18.0",
                                                            "available":  true,
                                                            "kind":  "msi",
                                                            "exeName":  "EmictoryPortatil.exe",
                                                            "windowExe":  "ventana\\electron\\EmictoryVentana.exe",
                                                            "upgradeCode":  "{7E1F4C2A-9B35-4D60-8A17-3C5E2F90B6D1}",
-                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.17/Emictory-0.6.17.msi",
-                                                           "sha256":  "24C60C1E3FA4F620DF94D316DE407125D50496AA58E18C657736BF2323F61A50",
-                                                           "sizeMb":  419.5,
+                                                           "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.18/Emictory-0.6.18.msi",
+                                                           "sha256":  "60F50B627FCDA09048F297CF1BB0BAC915ED8CC4BEC0C7F07C15C92D2982C343",
+                                                           "sizeMb":  419.6,
                                                            "components":  [
 
                                                                           ],
-                                                           "releaseNotes":  "Emictory versión MP 0.6.17: los puntos de ajuste y las curvas de un cable se ven siempre al elegirlo, aunque algo los tape. El enchufe alimentado desde abajo recibe el cable por su entrada de abajo, con la vuelta dentro de la caja. En las prácticas, los cables que ya vienen puestos pasan solos por los tubos y canaletas.",
+                                                           "releaseNotes":  "Emictory versión MP 0.6.18: al llevar una punta de prueba se ve solo la punta y su cable aparece al soltarla, sin pausas. Nueva cámara de puesta a tierra con tapa. Los guardamotores se rearman con «Cerrar (I)» y esperan a que el térmico se enfríe. La rueda del relé térmico se ajusta en amperes. El indicador de cuadros por segundo ya no marca en rojo con la escena quieta.",
                                                            "requiresWebView2":  false
                                                        }
                                        }
