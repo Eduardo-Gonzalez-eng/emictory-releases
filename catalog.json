@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.18.0",
+                                                             "latestVersion":  "0.6.19.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.18/Emictory-0.6.18-macos-arm64.zip",
-                                                             "sha256":  "C1B0D3D2BF1390329E0558289EE125EE860864FCC66A9805CBDFA7F171B06765",
-                                                             "sizeMb":  474.8,
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.19/Emictory-0.6.19-macos-arm64.zip",
+                                                             "sha256":  "5251FD04208DAB47AB9E2DE7AA3B360057D4F02D19490FD34B83BF384FB88E4D",
+                                                             "sizeMb":  475.6,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.18: al llevar una punta de prueba se ve solo la punta y su cable aparece al soltarla, sin pausas. Nueva cámara de puesta a tierra con tapa. Los guardamotores se rearman con «Cerrar (I)» y esperan a que el térmico se enfríe. La rueda del relé térmico se ajusta en amperes. El indicador de cuadros por segundo ya no marca en rojo con la escena quieta.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.19: nuevo medidor de bucle, con impedancia Zs y Zi y corriente de cortocircuito. Los instrumentos parten sin cables: se ponen con «Insertar cables» en Mandos. La corriente admisible de los cables sale del RIC N°04. Al cablear, los contactos del equipo salen ordenados en una banda. El motor de corriente continua tiene borne de tierra. El megóhmetro ya no aparece como averiado al medir una aislación baja.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
