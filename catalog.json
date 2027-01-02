@@ -51,20 +51,20 @@
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
-                                                             "latestVersion":  "0.6.18.0",
+                                                             "latestVersion":  "0.6.19.0",
                                                              "available":  true,
                                                              "kind":  "deb",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "ventana/electron/emictory-ventana",
                                                              "packageName":  "emictory",
                                                              "installDir":  "/opt/LoDanet/Emictory",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.18/emictory_0.6.18_amd64.deb",
-                                                             "sha256":  "00596A293E8354384DCF1A3B9C5E140C45AFC94414A9304E97CC6AE4B61F4316",
-                                                             "sizeMb":  474.4,
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.19/emictory_0.6.19_amd64.deb",
+                                                             "sha256":  "52875280DDEF491FCB39F492151FCC1C40114F9B6B26B3B30CF1C0CEDB97BC2C",
+                                                             "sizeMb":  475.2,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.18: al llevar una punta de prueba se ve solo la punta y su cable aparece al soltarla, sin pausas. Nueva cámara de puesta a tierra con tapa. Los guardamotores se rearman con «Cerrar (I)» y esperan a que el térmico se enfríe. La rueda del relé térmico se ajusta en amperes. El indicador de cuadros por segundo ya no marca en rojo con la escena quieta.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.19: nuevo medidor de bucle, con impedancia Zs y Zi y corriente de cortocircuito. Los instrumentos parten sin cables: se ponen con «Insertar cables» en Mandos. La corriente admisible de los cables sale del RIC N°04. Al cablear, los contactos del equipo salen ordenados en una banda. El motor de corriente continua tiene borne de tierra. El megóhmetro ya no aparece como averiado al medir una aislación baja.",
                                                              "requiresWebView2":  false
                                                          },
                                            "win-x64":  {
