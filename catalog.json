@@ -35,19 +35,19 @@
                          "legacyNotice":  "con soporte hasta marzo de 2027",
                          "platforms":  {
                                            "osx-arm64":  {
-                                                             "latestVersion":  "0.6.19.0",
+                                                             "latestVersion":  "0.6.20.0",
                                                              "available":  true,
                                                              "kind":  "app-zip",
                                                              "exeName":  "EmictoryPortatil",
                                                              "windowExe":  "../Frameworks/Emictory.app/Contents/MacOS/Electron",
                                                              "bundleName":  "Emictory.app",
-                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.19/Emictory-0.6.19-macos-arm64.zip",
-                                                             "sha256":  "5251FD04208DAB47AB9E2DE7AA3B360057D4F02D19490FD34B83BF384FB88E4D",
+                                                             "installerUrl":  "https://github.com/Eduardo-Gonzalez-eng/emictory-releases/releases/download/emictory-v0.6.20/Emictory-0.6.20-macos-arm64.zip",
+                                                             "sha256":  "0BFD3B615B8F5BB0E0B90C33DC0B78D9E83418FAD10DB4AD99D39B82C87D9582",
                                                              "sizeMb":  475.6,
                                                              "components":  [
 
                                                                             ],
-                                                             "releaseNotes":  "Emictory versión MP 0.6.19: nuevo medidor de bucle, con impedancia Zs y Zi y corriente de cortocircuito. Los instrumentos parten sin cables: se ponen con «Insertar cables» en Mandos. La corriente admisible de los cables sale del RIC N°04. Al cablear, los contactos del equipo salen ordenados en una banda. El motor de corriente continua tiene borne de tierra. El megóhmetro ya no aparece como averiado al medir una aislación baja.",
+                                                             "releaseNotes":  "Emictory versión MP 0.6.20: la tarjeta de bornes es más chica y muestra cada contacto donde está en el equipo; en las barras de reparto, cada conductor es una línea continua con sus derivaciones en orden. Los artefactos enchufados usan su propio cordón, que cuelga por delante de la toma. Los cables entre enchufes van por dentro del tubo.",
                                                              "requiresWebView2":  false
                                                          },
                                            "linux-x64":  {
